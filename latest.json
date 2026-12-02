@@ -1,0 +1,11 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "notes": "TikTok watermark-free option, real titles & thumbnails, new logo, in-app updater, edge-to-edge fit, and fixes.",
+  "apk": {
+    "arm64-v8a": "https://github.com/hassanxs/fatima-video-saver/releases/download/v1.2/app-arm64-v8a-release.apk",
+    "armeabi-v7a": "https://github.com/hassanxs/fatima-video-saver/releases/download/v1.2/app-armeabi-v7a-release.apk",
+    "x86_64": "https://github.com/hassanxs/fatima-video-saver/releases/download/v1.2/app-x86_64-release.apk",
+    "universal": "https://github.com/hassanxs/fatima-video-saver/releases/download/v1.2/app-universal-release.apk"
+  }
+}
