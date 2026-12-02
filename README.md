@@ -4,16 +4,24 @@ A private Android app that downloads videos shared from X, TikTok, Instagram, Yo
 
 > This repository hosts **release builds (APKs) only** — the source code is not published here.
 
-## Install
+## 📲 Scan to install
 
-Download the APK for your device from the **[latest release](../../releases/latest)** and open it (allow *"install unknown apps"* when your phone prompts).
+<img src="qr.png" alt="Scan to download Fatima Video Saver" width="300" />
 
-| Device | APK |
-|---|---|
-| Most phones (modern) | `app-arm64-v8a-release.apk` |
-| Older / 32-bit phones | `app-armeabi-v7a-release.apk` |
-| Emulators | `app-x86_64-release.apk` |
-| Not sure | `app-universal-release.apk` (larger, runs everywhere) |
+Point your phone's camera at the code above — it downloads the latest app directly. Then open the file and allow *"install unknown apps"* when prompted.
+
+*(The QR links to the **universal** build, which runs on every device. It always tracks the newest release, so the same code keeps working after updates.)*
+
+## Or download manually
+
+Grab the APK for your device from the **[latest release](../../releases/latest)**:
+
+| Device | APK | Size |
+|---|---|---|
+| Not sure / any device | `app-universal-release.apk` | ~196 MB |
+| Most modern phones | `app-arm64-v8a-release.apk` | ~57 MB |
+| Older / 32-bit phones | `app-armeabi-v7a-release.apk` | ~51 MB |
+| Emulators | `app-x86_64-release.apk` | ~60 MB |
 
 ## Updates
 
